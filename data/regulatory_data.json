@@ -1,5 +1,21 @@
 [
     {
+        "id": "fss_press_250078",
+        "title": "[금감원] 금융투자상품을 처음 만드는 단계부터 금융소비자가 더욱 충실히 보호되도록 하겠습니다",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250078&menuNo=200218&pageIndex=1",
+        "date": "2026-11-29",
+        "dept": "금융감독원(금융투자검사1국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250077",
+        "title": "[금감원] 금융감독원, 제5차 소비자위험대응협의회 개최",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250077&menuNo=200218&pageIndex=1",
+        "date": "2026-11-29",
+        "dept": "금융감독원(소비자피해예방국)",
+        "category": "보도자료"
+    },
+    {
         "id": "no010101_88256",
         "title": "금융시장 동향 및  증시안정조치 진행상황 점검",
         "url": "https://www.fsc.go.kr/no010101/88256?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
@@ -178,7 +194,7 @@
     {
         "id": "fss_press_250013",
         "title": "[금감원] 환매중단펀드를 보유한 퇴직연금 계좌도 실물이전이 가능해집니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250013&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250013&menuNo=200218&pageIndex=3",
         "date": "2026-11-25",
         "dept": "금융감독원(연금감독실)",
         "category": "보도자료"
@@ -186,7 +202,7 @@
     {
         "id": "fss_press_250012",
         "title": "[금감원] 금융감독원, 모험자본 활성화 추진 성과 및 향후 계획",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250012&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250012&menuNo=200218&pageIndex=3",
         "date": "2026-11-25",
         "dept": "금융감독원(자본시장감독국)",
         "category": "보도자료"
@@ -346,7 +362,7 @@
     {
         "id": "fss_press_249949",
         "title": "[금감원] 주요국 증시 변동성 확대에 따른 단계별 시장안정조치 시행",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249949&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249949&menuNo=200218&pageIndex=4",
         "date": "2026-11-23",
         "dept": "금융감독원(금융시장안정국/자본시장감독국)",
         "category": "보도자료"
@@ -458,7 +474,7 @@
     {
         "id": "fss_press_249914",
         "title": "[금감원] 금융소비자보호처장, 인천대학교 방문 교육 실시",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249914&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249914&menuNo=200218&pageIndex=5",
         "date": "2026-11-19",
         "dept": "금융감독원(금융교육국)",
         "category": "보도자료"
@@ -466,7 +482,7 @@
     {
         "id": "fss_press_249913",
         "title": "[금감원] 26.6월말 기준 금융회사 해외 부동산 대체투자 현황",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249913&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249913&menuNo=200218&pageIndex=5",
         "date": "2026-11-19",
         "dept": "금융감독원(감독혁신국)",
         "category": "보도자료"
