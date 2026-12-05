@@ -1,4 +1,4 @@
-window.lastUpdated = "2026-12-04 20:29 KST";
+window.lastUpdated = "2026-12-05 13:10 KST";
 window.regulatoryData = [
     {
         "id": "fss_press_250326",
@@ -18,7 +18,7 @@ window.regulatoryData = [
     },
     {
         "id": "no030101_88315",
-        "title": "금융시장동향(26.12.04). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.04)",
         "url": "https://www.fsc.go.kr/no030101/88315?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-04",
         "dept": "금융위원회",
@@ -26,7 +26,7 @@ window.regulatoryData = [
     },
     {
         "id": "no010101_88313",
-        "title": "금융위원회 인사보도(사무처장). 금일 등록된 게시글",
+        "title": "금융위원회 인사보도(사무처장)",
         "url": "https://www.fsc.go.kr/no010101/88313?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-04",
         "dept": "금융위원회(행정인사과)",
@@ -1951,7 +1951,7 @@ window.regulatoryData = [
     {
         "id": "notice_4184",
         "title": "「한국산업은행법 시행령」 일부개정령안 입법예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4184&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4184&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-10-22",
         "dept": "금융위원회",
         "category": "입법예고"
