@@ -1,5 +1,13 @@
-window.lastUpdated = "2026-12-05 13:10 KST";
+window.lastUpdated = "2026-12-06 12:46 KST";
 window.regulatoryData = [
+    {
+        "id": "fss_press_250348",
+        "title": "[금감원] 경기도 특사경 등 지자체와 대부중개사이트 공동점검 결과, 파악된 소비자 유의사항을 안내드립니다",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250348&menuNo=200218&pageIndex=1",
+        "date": "2026-12-06",
+        "dept": "금융감독원(서민금융보호국)",
+        "category": "보도자료"
+    },
     {
         "id": "fss_press_250326",
         "title": "[금감원] FSS 어린이 금융스쿨 8기 참가자를 모집합니다",
@@ -155,7 +163,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250299",
         "title": "[금감원] 2026년 회계법인, 감사반 회계현안 설명회 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250299&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250299&menuNo=200218&pageIndex=2",
         "date": "2026-12-03",
         "dept": "금융감독원(회계감리1국)",
         "category": "보도자료"
@@ -291,7 +299,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250117",
         "title": "[금감원] 내부회계관리제도 관련 법규 적용에 유의하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250117&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250117&menuNo=200218&pageIndex=3",
         "date": "2026-12-01",
         "dept": "금융감독원(회계감독국)",
         "category": "보도자료"
@@ -355,7 +363,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250080",
         "title": "[금감원] 2026년도 K-IFRS 제,개정 내용 설명회 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250080&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250080&menuNo=200218&pageIndex=4",
         "date": "2026-11-30",
         "dept": "금융감독원(회계감독국)",
         "category": "보도자료"
@@ -571,7 +579,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250033",
         "title": "[금감원] 26년 부적격 유사투자자문업자 직권말소 처리",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250033&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250033&menuNo=200218&pageIndex=5",
         "date": "2026-11-26",
         "dept": "금융감독원(자산운용감독국)",
         "category": "보도자료"
