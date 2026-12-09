@@ -1,8 +1,40 @@
-window.lastUpdated = "2026-12-08 17:05 KST";
+window.lastUpdated = "2026-12-09 16:34 KST";
 window.regulatoryData = [
     {
+        "id": "no010101_88326",
+        "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국제자문단 위원 위촉,  글로벌 투자자 시각으로 자본시장 개혁 박차. 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no010101/88326?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-09",
+        "dept": "금융위원회(자본과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250426",
+        "title": "[금감원] 제1회 민생금융범죄 피해예방 및 적발 유공자 시상식 개최",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218&pageIndex=1",
+        "date": "2026-12-09",
+        "dept": "금융감독원(민생침해대응총괄국/금융사기대응단/보험사기대응단/서민금융보호국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250425",
+        "title": "[금감원] 26년 하반기 보험회사 내부통제 워크숍 개최",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250425&menuNo=200218&pageIndex=1",
+        "date": "2026-12-09",
+        "dept": "금융감독원(보험검사1국/보험검사2국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250422",
+        "title": "[금감원] 사모펀드를 직접 운용하는 증권사의 내부통제를 강화하여 투자자 이익이 우선되도록 하겠습니다.",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250422&menuNo=200218&pageIndex=1",
+        "date": "2026-12-09",
+        "dept": "금융감독원(금융투자검사1국)",
+        "category": "보도자료"
+    },
+    {
         "id": "no030101_88322",
-        "title": "금융시장동향(26.12.07). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.07)",
         "url": "https://www.fsc.go.kr/no030101/88322?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-08",
         "dept": "금융위원회",
@@ -10,7 +42,7 @@ window.regulatoryData = [
     },
     {
         "id": "no010101_88323",
-        "title": "「투자성 상품 설명 가이드라인」 마련. 금일 등록된 게시글",
+        "title": "「투자성 상품 설명 가이드라인」 마련",
         "url": "https://www.fsc.go.kr/no010101/88323?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-08",
         "dept": "금융위원회(금융소비자정책과)",
@@ -59,7 +91,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250360",
         "title": "[금감원] 'OO증권 최이사입니다. 오늘의 추천 종목은..' 금융회사를 사칭한 가짜 주식거래 앱을 조심하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250360&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250360&menuNo=200218&pageIndex=2",
         "date": "2026-12-07",
         "dept": "금융감독원(민생침해대응총괄국)",
         "category": "보도자료"
@@ -67,7 +99,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250358",
         "title": "[금감원] 정보교류차단(Chinese Wall) 제도 정비를 통해 자본시장의 공정성과 투명성을 강화하겠습니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250358&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250358&menuNo=200218&pageIndex=2",
         "date": "2026-12-07",
         "dept": "금융감독원(금융투자검사1국)",
         "category": "보도자료"
@@ -75,7 +107,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250351",
         "title": "[금감원] 금융과 경제생활 과목 관련 겨울방학 금융과목 교사 연수를 실시합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250351&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250351&menuNo=200218&pageIndex=2",
         "date": "2026-12-07",
         "dept": "금융감독원(금융교육국)",
         "category": "보도자료"
@@ -227,7 +259,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250317",
         "title": "[금감원] 실손보험 백서 정책 토론회 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250317&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250317&menuNo=200218&pageIndex=3",
         "date": "2026-12-03",
         "dept": "금융감독원(보험상품분쟁2국)",
         "category": "보도자료"
@@ -235,7 +267,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250315",
         "title": "[금감원] 2026년 가계금융복지조사 결과",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250315&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250315&menuNo=200218&pageIndex=3",
         "date": "2026-12-03",
         "dept": "금융감독원(디지털금융총괄국)",
         "category": "보도자료"
@@ -243,7 +275,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250314",
         "title": "[금감원] 퇴직연금 IRP, 개설방식에 따라 수수료가 달라질 수 있습니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250314&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250314&menuNo=200218&pageIndex=3",
         "date": "2026-12-03",
         "dept": "금융감독원(연금감독실)",
         "category": "보도자료"
@@ -283,7 +315,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88297",
         "title": "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결",
-        "url": "https://www.fsc.go.kr/no010101/88297?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88297?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-02",
         "dept": "금융위원회(가상자산과)",
         "category": "보도자료"
@@ -347,7 +379,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250230",
         "title": "[금감원] 26.4분기 찾아가는 기업공시 설명회 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250230&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250230&menuNo=200218&pageIndex=4",
         "date": "2026-12-02",
         "dept": "금융감독원(기업공시국)",
         "category": "보도자료"
@@ -435,7 +467,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250090",
         "title": "[금감원] 26.12월부터 고난도 ELS 낙인근접 알림 등 투자자 정보제공이 대폭 강화됩니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250090&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250090&menuNo=200218&pageIndex=5",
         "date": "2026-11-30",
         "dept": "금융감독원(자본시장감독국)",
         "category": "보도자료"
@@ -443,7 +475,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250089",
         "title": "[금감원] 전세 계약이 조기 종료되었다면 보험료도 환급받으세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250089&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250089&menuNo=200218&pageIndex=5",
         "date": "2026-11-30",
         "dept": "금융감독원(보험검사2국)",
         "category": "보도자료"
@@ -475,7 +507,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88269",
         "title": "내년 5월부터 잠자는 카드포인트,  지역사랑상품권으로 바꿔 동네 상권서 쓴다",
-        "url": "https://www.fsc.go.kr/no010101/88269?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88269?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-30",
         "dept": "금융위원회(중소금융과)",
         "category": "보도자료"
