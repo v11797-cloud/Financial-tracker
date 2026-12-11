@@ -1,7 +1,47 @@
 [
     {
+        "id": "no030101_88362",
+        "title": "금융시장동향(26.12.11). 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no030101/88362?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-11",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "no010101_88352",
+        "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.. 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no010101/88352?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-11",
+        "dept": "금융위원회(혁신기획재정담당관실)",
+        "category": "보도자료"
+    },
+    {
+        "id": "notice_4196",
+        "title": "｢자본시장 대전환위원회의 설치 및 운영에 관한 규정｣  제정안 행정예고",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4196&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-11",
+        "dept": "금융위원회",
+        "category": "입법예고"
+    },
+    {
+        "id": "notice_4195",
+        "title": "「금융위원회와 그 소속기관 직제 시행규칙」 일부개정령(안) 입법예고",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4195&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-11",
+        "dept": "금융위원회",
+        "category": "입법예고"
+    },
+    {
+        "id": "fss_press_250464",
+        "title": "[금감원] 금융감독원, 금융권 합동 사랑의 온기나눔 활동 실시",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250464&menuNo=200218&pageIndex=1",
+        "date": "2026-12-11",
+        "dept": "금융감독원(기획조정국)",
+        "category": "보도자료"
+    },
+    {
         "id": "no030101_88349",
-        "title": "금융시장동향(26.12.10). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.10)",
         "url": "https://www.fsc.go.kr/no030101/88349?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회",
@@ -9,7 +49,7 @@
     },
     {
         "id": "no030101_88335",
-        "title": "금융시장동향(26.12.09). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.09)",
         "url": "https://www.fsc.go.kr/no030101/88335?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회",
@@ -17,7 +57,7 @@
     },
     {
         "id": "no010101_88348",
-        "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국회와의 소통 본격화 - 자본시장 대전환 방향에 대한 공감대 형성 및 국회와의 소통협업 의지 공유. 금일 등록된 게시글",
+        "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국회와의 소통 본격화 - 자본시장 대전환 방향에 대한 공감대 형성 및 국회와의 소통협업 의지 공유",
         "url": "https://www.fsc.go.kr/no010101/88348?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(자본과)",
@@ -25,7 +65,7 @@
     },
     {
         "id": "no010101_88344",
-        "title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원. 금일 등록된 게시글",
+        "title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
         "url": "https://www.fsc.go.kr/no010101/88344?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(금융정책과)",
@@ -33,7 +73,7 @@
     },
     {
         "id": "no010101_88342",
-        "title": "전금업·온투업 등 중소 금융사가 최근 심화되는 침해위협에 효과적으로 대응토록 보안규율과 지원제도를 획기적으로 개선하겠습니다.. 금일 등록된 게시글",
+        "title": "전금업·온투업 등 중소 금융사가 최근 심화되는 침해위협에 효과적으로 대응토록 보안규율과 지원제도를 획기적으로 개선하겠습니다.",
         "url": "https://www.fsc.go.kr/no010101/88342?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(금융안전과)",
@@ -41,7 +81,7 @@
     },
     {
         "id": "no010101_88341",
-        "title": "2026년 11월 가계대출 동향(잠정) 및  ｢가계부채 점검회의｣ 개최. 금일 등록된 게시글",
+        "title": "2026년 11월 가계대출 동향(잠정) 및  ｢가계부채 점검회의｣ 개최",
         "url": "https://www.fsc.go.kr/no010101/88341?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(금융정책과)",
@@ -49,7 +89,7 @@
     },
     {
         "id": "no010101_88337",
-        "title": "국민성장펀드 출범 1주년을 맞아  1년간 성과를 점검하고, 2027년도 운용방향과 3차 주력 프로젝트를 논의하였습니다.. 금일 등록된 게시글",
+        "title": "국민성장펀드 출범 1주년을 맞아  1년간 성과를 점검하고, 2027년도 운용방향과 3차 주력 프로젝트를 논의하였습니다.",
         "url": "https://www.fsc.go.kr/no010101/88337?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(국민성장펀드총괄과)",
@@ -57,7 +97,7 @@
     },
     {
         "id": "no010101_88334",
-        "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국제자문단(IAC) 위원 위촉 관련 정정드립니다.. 금일 등록된 게시글",
+        "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국제자문단(IAC) 위원 위촉 관련 정정드립니다.",
         "url": "https://www.fsc.go.kr/no010101/88334?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(자본과)",
@@ -65,7 +105,7 @@
     },
     {
         "id": "no010101_88332",
-        "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 증권선물위원회(’26.12.9.) 조치 의결. 금일 등록된 게시글",
+        "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 증권선물위원회(’26.12.9.) 조치 의결",
         "url": "https://www.fsc.go.kr/no010101/88332?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(회계제도팀)",
@@ -122,7 +162,7 @@
     {
         "id": "fss_press_250422",
         "title": "[금감원] 사모펀드를 직접 운용하는 증권사의 내부통제를 강화하여 투자자 이익이 우선되도록 하겠습니다.",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250422&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250422&menuNo=200218&pageIndex=2",
         "date": "2026-12-09",
         "dept": "금융감독원(금융투자검사1국)",
         "category": "보도자료"
@@ -154,7 +194,7 @@
     {
         "id": "no010101_88323",
         "title": "「투자성 상품 설명 가이드라인」 마련",
-        "url": "https://www.fsc.go.kr/no010101/88323?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88323?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-08",
         "dept": "금융위원회(금융소비자정책과)",
         "category": "보도자료"
@@ -218,7 +258,7 @@
     {
         "id": "fss_press_250351",
         "title": "[금감원] 금융과 경제생활 과목 관련 겨울방학 금융과목 교사 연수를 실시합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250351&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250351&menuNo=200218&pageIndex=3",
         "date": "2026-12-07",
         "dept": "금융감독원(금융교육국)",
         "category": "보도자료"
@@ -386,7 +426,7 @@
     {
         "id": "fss_press_250314",
         "title": "[금감원] 퇴직연금 IRP, 개설방식에 따라 수수료가 달라질 수 있습니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250314&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250314&menuNo=200218&pageIndex=4",
         "date": "2026-12-03",
         "dept": "금융감독원(연금감독실)",
         "category": "보도자료"
@@ -434,7 +474,7 @@
     {
         "id": "no010101_88295",
         "title": "12.2일부터 여전업권 최초로  사잇돌대출이 출시됩니다.",
-        "url": "https://www.fsc.go.kr/no010101/88295?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88295?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-02",
         "dept": "금융위원회(중소금융과)",
         "category": "보도자료"
@@ -706,7 +746,7 @@
     {
         "id": "no030101_88263",
         "title": "금융시장동향(26.11.27)",
-        "url": "https://www.fsc.go.kr/no030101/88263?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88263?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-27",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1290,7 +1330,7 @@
     {
         "id": "no030101_88155",
         "title": "금융시장동향(26.11.13)",
-        "url": "https://www.fsc.go.kr/no030101/88155?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88155?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-16",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -2118,7 +2158,7 @@
     {
         "id": "notice_4186",
         "title": "「한국주택금융공사법 시행령」 일부개정령안 입법예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4186&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4186&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-10-26",
         "dept": "금융위원회",
         "category": "입법예고"
@@ -2182,7 +2222,7 @@
     {
         "id": "notice_4185",
         "title": "「여신전문금융업감독규정」 일부개정고시안 규정변경예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4185&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4185&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-10-23",
         "dept": "금융위원회",
         "category": "입법예고"
@@ -3257,7 +3297,7 @@
     {
         "id": "notice_4176",
         "title": "｢금융소비자 보호에 관한 감독규정｣ 일부개정고시안 규정변경예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4176&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4176&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-09-28",
         "dept": "금융위원회",
         "category": "입법예고"
@@ -3447,7 +3487,7 @@
     {
         "id": "notice_4175",
         "title": "「자본시장과 금융투자업에 관한 법률 시행규칙」일부개정령안 입법예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4175&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4175&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-09-21",
         "dept": "금융위원회",
         "category": "입법예고"
