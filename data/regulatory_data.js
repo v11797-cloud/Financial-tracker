@@ -1,8 +1,8 @@
-window.lastUpdated = "2026-12-11 20:58 KST";
+window.lastUpdated = "2026-12-12 21:14 KST";
 window.regulatoryData = [
     {
         "id": "no030101_88362",
-        "title": "금융시장동향(26.12.11). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.11)",
         "url": "https://www.fsc.go.kr/no030101/88362?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-11",
         "dept": "금융위원회",
@@ -10,7 +10,7 @@ window.regulatoryData = [
     },
     {
         "id": "no010101_88352",
-        "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.. 금일 등록된 게시글",
+        "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
         "url": "https://www.fsc.go.kr/no010101/88352?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-11",
         "dept": "금융위원회(혁신기획재정담당관실)",
