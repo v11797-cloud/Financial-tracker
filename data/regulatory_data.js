@@ -1,5 +1,21 @@
-window.lastUpdated = "2026-12-12 21:14 KST";
+window.lastUpdated = "2026-12-13 18:57 KST";
 window.regulatoryData = [
+    {
+        "id": "fss_press_250480",
+        "title": "[금감원] 가상자산사업자 변경신고 심사결과 및 유의사항 안내",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250480&menuNo=200218&pageIndex=1",
+        "date": "2026-12-13",
+        "dept": "금융감독원(가상자산감독국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250479",
+        "title": "[금감원] 택배, 교통범칙금 사칭 스미싱 증가 소비자경보 발령",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218&pageIndex=1",
+        "date": "2026-12-13",
+        "dept": "금융감독원(여신금융감독국)",
+        "category": "보도자료"
+    },
     {
         "id": "no030101_88362",
         "title": "금융시장동향(26.12.11)",
@@ -147,7 +163,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250426",
         "title": "[금감원] 제1회 민생금융범죄 피해예방 및 적발 유공자 시상식 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218&pageIndex=2",
         "date": "2026-12-09",
         "dept": "금융감독원(민생침해대응총괄국/금융사기대응단/보험사기대응단/서민금융보호국)",
         "category": "보도자료"
@@ -155,7 +171,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250425",
         "title": "[금감원] 26년 하반기 보험회사 내부통제 워크숍 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250425&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250425&menuNo=200218&pageIndex=2",
         "date": "2026-12-09",
         "dept": "금융감독원(보험검사1국/보험검사2국)",
         "category": "보도자료"
@@ -243,7 +259,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250360",
         "title": "[금감원] 'OO증권 최이사입니다. 오늘의 추천 종목은..' 금융회사를 사칭한 가짜 주식거래 앱을 조심하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250360&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250360&menuNo=200218&pageIndex=3",
         "date": "2026-12-07",
         "dept": "금융감독원(민생침해대응총괄국)",
         "category": "보도자료"
@@ -251,7 +267,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250358",
         "title": "[금감원] 정보교류차단(Chinese Wall) 제도 정비를 통해 자본시장의 공정성과 투명성을 강화하겠습니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250358&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250358&menuNo=200218&pageIndex=3",
         "date": "2026-12-07",
         "dept": "금융감독원(금융투자검사1국)",
         "category": "보도자료"
@@ -411,7 +427,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250317",
         "title": "[금감원] 실손보험 백서 정책 토론회 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250317&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250317&menuNo=200218&pageIndex=4",
         "date": "2026-12-03",
         "dept": "금융감독원(보험상품분쟁2국)",
         "category": "보도자료"
@@ -419,7 +435,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250315",
         "title": "[금감원] 2026년 가계금융복지조사 결과",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250315&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250315&menuNo=200218&pageIndex=4",
         "date": "2026-12-03",
         "dept": "금융감독원(디지털금융총괄국)",
         "category": "보도자료"
@@ -531,7 +547,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250230",
         "title": "[금감원] 26.4분기 찾아가는 기업공시 설명회 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250230&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250230&menuNo=200218&pageIndex=5",
         "date": "2026-12-02",
         "dept": "금융감독원(기업공시국)",
         "category": "보도자료"
@@ -9061,16 +9077,5 @@ window.regulatoryData = [
         "law_name": "농업은행법시행령",
         "prom_no": "01267",
         "enf_date": "1957-04-04"
-    },
-    {
-        "id": "law_농업은행법_00437_1957-02-14",
-        "title": "[농업은행법] (공포 제00437호 | 시행일 1957-02-14)",
-        "url": "https://www.law.go.kr/법령/%EB%86%8D%EC%97%85%EC%9D%80%ED%96%89%EB%B2%95",
-        "date": "1957-02-14",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "농업은행법",
-        "prom_no": "00437",
-        "enf_date": "1957-02-14"
     }
 ];
