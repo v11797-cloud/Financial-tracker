@@ -1,5 +1,29 @@
 [
     {
+        "id": "no030101_88412",
+        "title": "금융시장동향(26.12.17). 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no030101/88412?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-18",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "no010101_88411",
+        "title": "‘27년 정책금융 계획 260.5조원 중 160조원을 5대 중점분야에 집중 공급 - 제15차 정책금융지원협의회 개최. 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no010101/88411?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-18",
+        "dept": "금융위원회(산업금융과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250548",
+        "title": "[금감원] 2026년 11월 외국인 증권투자 동향",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250548&menuNo=200218&pageIndex=1",
+        "date": "2026-12-18",
+        "dept": "금융감독원(자본시장감독국)",
+        "category": "보도자료"
+    },
+    {
         "id": "fss_press_250542",
         "title": "[금감원] 금감원, 2026년 하반기 은행권 내부통제 워크숍 개최",
         "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250542&menuNo=200218&pageIndex=1",
@@ -16,8 +40,24 @@
         "category": "보도자료"
     },
     {
+        "id": "no030101_88403",
+        "title": "금융시장동향(26.12.16)",
+        "url": "https://www.fsc.go.kr/no030101/88403?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-17",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "no010101_88409",
+        "title": "주주권익 제고를 위한 기업공시 개선방안 등  2026년 하반기 적극행정 우수공무원 시상",
+        "url": "https://www.fsc.go.kr/no010101/88409?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-17",
+        "dept": "금융위원회(규제개혁법무담당관실)",
+        "category": "보도자료"
+    },
+    {
         "id": "no030101_88373",
-        "title": "금융시장동향(26.12.15). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.15)",
         "url": "https://www.fsc.go.kr/no030101/88373?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-16",
         "dept": "금융위원회",
@@ -106,7 +146,7 @@
     {
         "id": "fss_press_250521",
         "title": "[금감원] 2026년 정기 신용위험평가 결과 및 향후 계획",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250521&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250521&menuNo=200218&pageIndex=2",
         "date": "2026-12-16",
         "dept": "금융감독원(신용감독국)",
         "category": "보도자료"
@@ -178,7 +218,7 @@
     {
         "id": "no010101_88365",
         "title": "가상자산사업자 변경신고 심사결과  및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
-        "url": "https://www.fsc.go.kr/no010101/88365?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88365?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-14",
         "dept": "금융위원회(가상자산검사과)",
         "category": "보도자료"
@@ -202,7 +242,7 @@
     {
         "id": "fss_press_250493",
         "title": "[금감원] 보험 상품설명서, 중요한 정보부터 알기 쉽게 안내합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218&pageIndex=3",
         "date": "2026-12-14",
         "dept": "금융감독원(보험감독국)",
         "category": "보도자료"
@@ -226,7 +266,7 @@
     {
         "id": "no010101_88352",
         "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
-        "url": "https://www.fsc.go.kr/no010101/88352?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88352?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-11",
         "dept": "금융위원회(혁신기획재정담당관실)",
         "category": "보도자료"
@@ -354,7 +394,7 @@
     {
         "id": "no010101_88326",
         "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국제자문단 위원 위촉,  글로벌 투자자 시각으로 자본시장 개혁 박차",
-        "url": "https://www.fsc.go.kr/no010101/88326?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88326?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-09",
         "dept": "금융위원회(자본과)",
         "category": "보도자료"
@@ -362,7 +402,7 @@
     {
         "id": "fss_press_250426",
         "title": "[금감원] 제1회 민생금융범죄 피해예방 및 적발 유공자 시상식 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250426&menuNo=200218&pageIndex=4",
         "date": "2026-12-09",
         "dept": "금융감독원(민생침해대응총괄국/금융사기대응단/보험사기대응단/서민금융보호국)",
         "category": "보도자료"
@@ -410,7 +450,7 @@
     {
         "id": "no010101_88323",
         "title": "「투자성 상품 설명 가이드라인」 마련",
-        "url": "https://www.fsc.go.kr/no010101/88323?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88323?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-08",
         "dept": "금융위원회(금융소비자정책과)",
         "category": "보도자료"
@@ -458,7 +498,7 @@
     {
         "id": "fss_press_250360",
         "title": "[금감원] 'OO증권 최이사입니다. 오늘의 추천 종목은..' 금융회사를 사칭한 가짜 주식거래 앱을 조심하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250360&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250360&menuNo=200218&pageIndex=5",
         "date": "2026-12-07",
         "dept": "금융감독원(민생침해대응총괄국)",
         "category": "보도자료"
@@ -562,7 +602,7 @@
     {
         "id": "no030101_88312",
         "title": "금융시장동향(26.12.03)",
-        "url": "https://www.fsc.go.kr/no030101/88312?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88312?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-03",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -570,7 +610,7 @@
     {
         "id": "no030101_88305",
         "title": "금융시장동향(26.12.02)",
-        "url": "https://www.fsc.go.kr/no030101/88305?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88305?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-03",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1354,7 +1394,7 @@
     {
         "id": "no030101_88177",
         "title": "금융시장동향(26.11.19)",
-        "url": "https://www.fsc.go.kr/no030101/88177?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88177?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-20",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1362,7 +1402,7 @@
     {
         "id": "no030101_88170",
         "title": "금융시장동향(26.11.18)",
-        "url": "https://www.fsc.go.kr/no030101/88170?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88170?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-19",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -3160,7 +3200,7 @@
     {
         "id": "notice_4180",
         "title": "｢금융투자업규정｣ 일부개정고시안 규정변경예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4180&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4180&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-10-02",
         "dept": "금융위원회",
         "category": "입법예고"
@@ -8946,60 +8986,5 @@
         "law_name": "국민은행법시행령",
         "prom_no": "14438",
         "enf_date": "1994-12-23"
-    },
-    {
-        "id": "law_국민은행법시행령_13176_1990-12-06",
-        "title": "[국민은행법시행령] (공포 제13176호 | 시행일 1990-12-06)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
-        "date": "1990-12-06",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법시행령",
-        "prom_no": "13176",
-        "enf_date": "1990-12-06"
-    },
-    {
-        "id": "law_국민은행법_04169_1989-12-30",
-        "title": "[국민은행법] (공포 제04169호 | 시행일 1989-12-30)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95",
-        "date": "1989-12-30",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법",
-        "prom_no": "04169",
-        "enf_date": "1989-12-30"
-    },
-    {
-        "id": "law_국민은행법시행령_11072_1983-03-16",
-        "title": "[국민은행법시행령] (공포 제11072호 | 시행일 1983-03-16)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
-        "date": "1983-03-16",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법시행령",
-        "prom_no": "11072",
-        "enf_date": "1983-03-16"
-    },
-    {
-        "id": "law_국민은행법_03626_1982-12-31",
-        "title": "[국민은행법] (공포 제03626호 | 시행일 1982-12-31)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95",
-        "date": "1982-12-31",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법",
-        "prom_no": "03626",
-        "enf_date": "1982-12-31"
-    },
-    {
-        "id": "law_국민은행법시행령_10886_1982-08-09",
-        "title": "[국민은행법시행령] (공포 제10886호 | 시행일 1982-08-09)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
-        "date": "1982-08-09",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법시행령",
-        "prom_no": "10886",
-        "enf_date": "1982-08-09"
     }
 ]
