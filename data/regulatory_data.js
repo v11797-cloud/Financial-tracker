@@ -1,8 +1,8 @@
-window.lastUpdated = "2026-12-18 11:00 KST";
+window.lastUpdated = "2026-12-19 10:58 KST";
 window.regulatoryData = [
     {
         "id": "no030101_88412",
-        "title": "금융시장동향(26.12.17). 금일 등록된 게시글",
+        "title": "금융시장동향(26.12.17)",
         "url": "https://www.fsc.go.kr/no030101/88412?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-18",
         "dept": "금융위원회",
@@ -10,7 +10,7 @@ window.regulatoryData = [
     },
     {
         "id": "no010101_88411",
-        "title": "‘27년 정책금융 계획 260.5조원 중 160조원을 5대 중점분야에 집중 공급 - 제15차 정책금융지원협의회 개최. 금일 등록된 게시글",
+        "title": "‘27년 정책금융 계획 260.5조원 중 160조원을 5대 중점분야에 집중 공급 - 제15차 정책금융지원협의회 개최",
         "url": "https://www.fsc.go.kr/no010101/88411?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-18",
         "dept": "금융위원회(산업금융과)",
@@ -22,6 +22,22 @@ window.regulatoryData = [
         "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250548&menuNo=200218&pageIndex=1",
         "date": "2026-12-18",
         "dept": "금융감독원(자본시장감독국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250555",
+        "title": "[금감원] 2026년도 포용금융 시상식 및 발표회 개최",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250555&menuNo=200218&pageIndex=1",
+        "date": "2026-12-18",
+        "dept": "금융감독원(은행감독국/은행리스크감독국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250554",
+        "title": "[금감원] ’26년도 금융정보보호협의회 정기총회 개최",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250554&menuNo=200218&pageIndex=1",
+        "date": "2026-12-18",
+        "dept": "금융감독원(디지털금융총괄국)",
         "category": "보도자료"
     },
     {
@@ -131,7 +147,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250523",
         "title": "[금감원] 가상자산?AI...불법 유사수신업체는 당신의 은퇴자금을 지켜주지 않습니다!",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250523&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250523&menuNo=200218&pageIndex=2",
         "date": "2026-12-16",
         "dept": "금융감독원(민생침해대응총괄국)",
         "category": "보도자료"
@@ -139,7 +155,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250522",
         "title": "[금감원] 반복되는 매출 부풀리기, 주의가 필요합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250522&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250522&menuNo=200218&pageIndex=2",
         "date": "2026-12-16",
         "dept": "금융감독원(회계감리1국/회계감리2국)",
         "category": "보도자료"
@@ -151,6 +167,14 @@ window.regulatoryData = [
         "date": "2026-12-16",
         "dept": "금융감독원(신용감독국)",
         "category": "보도자료"
+    },
+    {
+        "id": "notice_4200",
+        "title": "「금융위원회와 그 소속기관 직제 시행규칙」 일부개정령(안) 재입법예고",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4200&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-16",
+        "dept": "금융위원회",
+        "category": "입법예고"
     },
     {
         "id": "no030101_88366",
@@ -235,7 +259,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250494",
         "title": "[금감원] 상법 개정 이후 조직개편 공시심사 결과 공개",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250494&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250494&menuNo=200218&pageIndex=3",
         "date": "2026-12-14",
         "dept": "금융감독원(공시심사국)",
         "category": "보도자료"
@@ -387,7 +411,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250450",
         "title": "[금감원] 26.9월말 기준 보험회사 지급여력비율 현황",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250450&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250450&menuNo=200218&pageIndex=4",
         "date": "2026-12-10",
         "dept": "금융감독원(계리리스크감독국)",
         "category": "보도자료"
@@ -491,7 +515,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250359",
         "title": "[금감원] 보험약관, 내가 가입한 것만 담아 얇아지고 쉬워집니다.",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250359&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250359&menuNo=200218&pageIndex=5",
         "date": "2026-12-07",
         "dept": "금융감독원(보험상품분쟁1국/보험감독국/보험상품분쟁2국)",
         "category": "보도자료"
@@ -531,7 +555,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250363",
         "title": "[금감원] 금융감독원은 대부업자의 준법의식 제고 및 개인채무자 보호 강화를 위해 대부업자 대상 전국 순회 설명회를 개최합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250363&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250363&menuNo=200218&pageIndex=5",
         "date": "2026-12-07",
         "dept": "금융감독원(서민금융보호국)",
         "category": "보도자료"
@@ -8954,38 +8978,5 @@ window.regulatoryData = [
         "law_name": "국민은행법",
         "prom_no": "05505",
         "enf_date": "1998-04-01"
-    },
-    {
-        "id": "law_국민은행법시행령_14959_1996-03-28",
-        "title": "[국민은행법시행령] (공포 제14959호 | 시행일 1996-03-28)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
-        "date": "1996-03-28",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법시행령",
-        "prom_no": "14959",
-        "enf_date": "1996-03-28"
-    },
-    {
-        "id": "law_국민은행법_04862_1995-01-05",
-        "title": "[국민은행법] (공포 제04862호 | 시행일 1995-01-05)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95",
-        "date": "1995-01-05",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법",
-        "prom_no": "04862",
-        "enf_date": "1995-01-05"
-    },
-    {
-        "id": "law_국민은행법시행령_14438_1994-12-23",
-        "title": "[국민은행법시행령] (공포 제14438호 | 시행일 1994-12-23)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9",
-        "date": "1994-12-23",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법시행령",
-        "prom_no": "14438",
-        "enf_date": "1994-12-23"
     }
 ];
