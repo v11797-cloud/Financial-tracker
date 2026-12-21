@@ -1,5 +1,45 @@
 [
     {
+        "id": "no010101_88421",
+        "title": "’26년 4분기 혁신금융서비스 지정  정기신청 개시. 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no010101/88421?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-21",
+        "dept": "금융위원회(디지털금융총괄과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "no010101_88419",
+        "title": "온·오프라인 통합 부채증명서로 개인회생·파산 부채증빙 부담을 덜어드립니다.. 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no010101/88419?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-21",
+        "dept": "금융위원회(금융데이터정책과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250566",
+        "title": "[금감원] 복잡한 고민은 한 곳에, 든든한 지원은 한 번에",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250566&menuNo=200218&pageIndex=1",
+        "date": "2026-12-21",
+        "dept": "금융감독원(민생침해대응총괄국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250562",
+        "title": "[금감원] 투자자 편익 증진 및 투자자 피해 예방을 위해, 증권사 디지털 플랫폼 가이드라인을 마련하였습니다.",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250562&menuNo=200218&pageIndex=1",
+        "date": "2026-12-20",
+        "dept": "금융감독원(금융투자검사1국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250561",
+        "title": "[금감원] 고인의 계좌에 등록된 자동납부 내역 금융회사 한 곳에서 한 번에 조회한다",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250561&menuNo=200218&pageIndex=1",
+        "date": "2026-12-20",
+        "dept": "금융감독원(디지털금융총괄국)",
+        "category": "보도자료"
+    },
+    {
         "id": "no030101_88412",
         "title": "금융시장동향(26.12.17)",
         "url": "https://www.fsc.go.kr/no030101/88412?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
@@ -138,7 +178,7 @@
     {
         "id": "fss_press_250527",
         "title": "[금감원] 금융감독원 조직개편 및 부서장 인사 실시",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250527&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250527&menuNo=200218&pageIndex=2",
         "date": "2026-12-16",
         "dept": "금융감독원(기획조정국/인사연수국)",
         "category": "보도자료"
@@ -194,7 +234,7 @@
     {
         "id": "no010101_88369",
         "title": "대전환위 보도참고 > > 자본시장 대전환위원회, 재정경제부와 자본시장 발전을 위한 정책 협의 개최",
-        "url": "https://www.fsc.go.kr/no010101/88369?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88369?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-15",
         "dept": "금융위원회(자본시장)",
         "category": "보도자료"
@@ -202,7 +242,7 @@
     {
         "id": "no010101_88368",
         "title": "PG업 정산자금 보호 및 경영건전성 확보를 위한 ｢전자금융거래법 시행령｣ 개정안 국무회의 의결",
-        "url": "https://www.fsc.go.kr/no010101/88368?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88368?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-15",
         "dept": "금융위원회(디지털금융총괄과)",
         "category": "보도자료"
@@ -210,7 +250,7 @@
     {
         "id": "fss_press_250506",
         "title": "[금감원] 보험사기 「특별 신고 포상 기간」 운영 성과 및 향후 계획",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=3",
         "date": "2026-12-15",
         "dept": "금융감독원(보험사기대응단)",
         "category": "보도자료"
@@ -218,7 +258,7 @@
     {
         "id": "fss_press_250505",
         "title": "[금감원] 이용자 눈높이에 맞게 확 바뀐 통합연금포털을 통해 내 연금을 CARE하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250505&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250505&menuNo=200218&pageIndex=3",
         "date": "2026-12-15",
         "dept": "금융감독원(연금감독실/정보화전략국)",
         "category": "보도자료"
@@ -226,7 +266,7 @@
     {
         "id": "fss_press_250507",
         "title": "[금감원] '26년 금융소비자보호 실태평가 결과",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250507&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250507&menuNo=200218&pageIndex=3",
         "date": "2026-12-15",
         "dept": "금융감독원(소비자권익보호국)",
         "category": "보도자료"
@@ -234,7 +274,7 @@
     {
         "id": "fss_press_250504",
         "title": "[금감원] 2026년도 금융감독원 적극행정 우수사례 선정",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250504&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250504&menuNo=200218&pageIndex=3",
         "date": "2026-12-15",
         "dept": "금융감독원(기획조정국)",
         "category": "보도자료"
@@ -386,7 +426,7 @@
     {
         "id": "no010101_88332",
         "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 증권선물위원회(’26.12.9.) 조치 의결",
-        "url": "https://www.fsc.go.kr/no010101/88332?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88332?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회(회계제도팀)",
         "category": "보도자료"
@@ -394,7 +434,7 @@
     {
         "id": "fss_press_250453",
         "title": "[금감원] 금융감독원장, 불법사금융 피해자와 함께 ‘사람 살리는 금융’ 릴레이 캠페인 동참",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250453&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250453&menuNo=200218&pageIndex=4",
         "date": "2026-12-10",
         "dept": "금융감독원(민생침해대응총괄국)",
         "category": "보도자료"
@@ -402,7 +442,7 @@
     {
         "id": "fss_press_250449",
         "title": "[금감원] 2027년 외부감사인 선임시 유의사항 안내",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250449&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250449&menuNo=200218&pageIndex=4",
         "date": "2026-12-10",
         "dept": "금융감독원(회계감독국)",
         "category": "보도자료"
@@ -458,7 +498,7 @@
     {
         "id": "no010101_88331",
         "title": "상장폐지 등 회피 목적의 부정거래행위에 대한 조치 - 제22차 증권선물위원회(12.9.) 의결",
-        "url": "https://www.fsc.go.kr/no010101/88331?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88331?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-09",
         "dept": "금융위원회(자본시장조사총괄과)",
         "category": "보도자료"
@@ -482,7 +522,7 @@
     {
         "id": "fss_press_250376",
         "title": "[금감원] 보험회사의 경영공시를 개선하여 시장에 대한 충실한 정보제공과 이를 통한 스스로의 위험관리 역량 강화를 유도하겠습니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250376&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250376&menuNo=200218&pageIndex=5",
         "date": "2026-12-08",
         "dept": "금융감독원(계리리스크감독국)",
         "category": "보도자료"
@@ -490,7 +530,7 @@
     {
         "id": "fss_press_250372",
         "title": "[금감원] 2025사업연도 회계법인 사업보고서 분석 결과",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250372&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250372&menuNo=200218&pageIndex=5",
         "date": "2026-12-08",
         "dept": "금융감독원(감사인감리국)",
         "category": "보도자료"
@@ -498,7 +538,7 @@
     {
         "id": "fss_press_250371",
         "title": "[금감원] 2027년 1학기 대학 실용금융 강좌 개설지원을 신청하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250371&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250371&menuNo=200218&pageIndex=5",
         "date": "2026-12-08",
         "dept": "금융감독원(금융교육국)",
         "category": "보도자료"
@@ -8922,60 +8962,5 @@
         "law_name": "여신전문금융업법",
         "prom_no": "07428",
         "enf_date": "2006-04-01"
-    },
-    {
-        "id": "law_여신전문금융업법_07344_2005-04-28",
-        "title": "[여신전문금융업법] (공포 제07344호 | 시행일 2005-04-28)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2005-01-27",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "07344",
-        "enf_date": "2005-04-28"
-    },
-    {
-        "id": "law_여신전문금융업법_07343_2005-04-28",
-        "title": "[여신전문금융업법] (공포 제07343호 | 시행일 2005-04-28)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2005-01-27",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "07343",
-        "enf_date": "2005-04-28"
-    },
-    {
-        "id": "law_여신전문금융업법_07343_2005-01-27",
-        "title": "[여신전문금융업법] (공포 제07343호 | 시행일 2005-01-27)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2005-01-27",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "07343",
-        "enf_date": "2005-01-27"
-    },
-    {
-        "id": "law_여신전문금융업법_06909_2004-05-30",
-        "title": "[여신전문금융업법] (공포 제06909호 | 시행일 2004-05-30)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2003-05-29",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "06909",
-        "enf_date": "2004-05-30"
-    },
-    {
-        "id": "law_국민은행법_05505_1998-04-01",
-        "title": "[국민은행법] (공포 제05505호 | 시행일 1998-04-01)",
-        "url": "https://www.law.go.kr/법령/%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%EB%B2%95",
-        "date": "1998-01-13",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "국민은행법",
-        "prom_no": "05505",
-        "enf_date": "1998-04-01"
     }
 ]
