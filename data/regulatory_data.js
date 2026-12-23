@@ -1,8 +1,40 @@
-window.lastUpdated = "2026-12-22 12:44 KST";
+window.lastUpdated = "2026-12-23 12:12 KST";
 window.regulatoryData = [
     {
+        "id": "no030101_88455",
+        "title": "금융시장동향(26.12.22). 금일 등록된 게시글",
+        "url": "https://www.fsc.go.kr/no030101/88455?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-23",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "fss_press_250630",
+        "title": "[금감원] 투자자의 합리적인 투자 판단과 공정한 시장질서 유지를 위해 허위,과장광고를 근절해 나가겠습니다",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250630&menuNo=200218&pageIndex=1",
+        "date": "2026-12-23",
+        "dept": "금융감독원(금융투자검사1국/소비자피해예방국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250629",
+        "title": "[금감원] 2026년 결산 및 외부감사 관련 유의사항 안내",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250629&menuNo=200218&pageIndex=1",
+        "date": "2026-12-23",
+        "dept": "금융감독원(회계감리1국/회계감리2국/회계감독국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "fss_press_250628",
+        "title": "[금감원] 소비자 의견을 반영하여 금융상품 비교공시시스템을 개선하겠습니다",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250628&menuNo=200218&pageIndex=1",
+        "date": "2026-12-23",
+        "dept": "금융감독원(소비자피해예방국/연금감독실/정보화전략국)",
+        "category": "보도자료"
+    },
+    {
         "id": "no010101_88447",
-        "title": "「3대 민생 프로젝트」 ➋ 금융 안심:서민에게 다가가는 금융. 금일 등록된 게시글",
+        "title": "「3대 민생 프로젝트」 ➋ 금융 안심:서민에게 다가가는 금융",
         "url": "https://www.fsc.go.kr/no010101/88447?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-22",
         "dept": "금융위원회(금융정책과)",
@@ -10,7 +42,7 @@ window.regulatoryData = [
     },
     {
         "id": "no010101_88440",
-        "title": "공정위‧금융위‧국세청‧금감원,  민생침해 불법행위 공동대응을 위한 MOU 체결. 금일 등록된 게시글",
+        "title": "공정위‧금융위‧국세청‧금감원,  민생침해 불법행위 공동대응을 위한 MOU 체결",
         "url": "https://www.fsc.go.kr/no010101/88440?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-22",
         "dept": "금융위원회(가계금융과)",
@@ -41,19 +73,27 @@ window.regulatoryData = [
         "category": "보도자료"
     },
     {
-        "id": "fss_press_250611",
-        "title": "[금감원] 제6차 「생산적 금융 협의체」 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250611&menuNo=200218&pageIndex=1",
-        "date": "2026-12-22",
-        "dept": "금융감독원(은행리스크감독국)",
-        "category": "보도자료"
-    },
-    {
         "id": "fss_press_250612",
         "title": "[금감원] 금투산업 모험자본 공급 활성화를 위해 모험자본 의무규제를 합리적으로 개선합니다",
         "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250612&menuNo=200218&pageIndex=1",
         "date": "2026-12-22",
         "dept": "금융감독원(자본시장감독국)",
+        "category": "보도자료"
+    },
+    {
+        "id": "no010101_88451",
+        "title": "2026년 D-테스트베드  시상식 및 현장 간담회 개최",
+        "url": "https://www.fsc.go.kr/no010101/88451?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-22",
+        "dept": "금융위원회(디지털금융총괄과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "no010101_88450",
+        "title": "제6차 「생산적 금융 협의체」 개최 - 지주, 보험, 증권, 정책금융과 ’26년 추진 경과, ’27년 계획 등 논의",
+        "url": "https://www.fsc.go.kr/no010101/88450?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-22",
+        "dept": "금융위원회(금융정책과,산업금융과,국민성장펀드총괄과,은행과,보험과,자본시장과)",
         "category": "보도자료"
     },
     {
@@ -131,7 +171,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250567",
         "title": "[금감원] 27년부터 저축은행, 카드, 캐피탈社도 복지 위기 가구 발굴 함께 나선다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250567&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250567&menuNo=200218&pageIndex=2",
         "date": "2026-12-21",
         "dept": "금융감독원(중소금융감독국/여신금융감독국)",
         "category": "보도자료"
@@ -139,7 +179,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250562",
         "title": "[금감원] 투자자 편익 증진 및 투자자 피해 예방을 위해, 증권사 디지털 플랫폼 가이드라인을 마련하였습니다.",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250562&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250562&menuNo=200218&pageIndex=2",
         "date": "2026-12-20",
         "dept": "금융감독원(금융투자검사1국)",
         "category": "보도자료"
@@ -163,7 +203,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88411",
         "title": "‘27년 정책금융 계획 260.5조원 중 160조원을 5대 중점분야에 집중 공급 - 제15차 정책금융지원협의회 개최",
-        "url": "https://www.fsc.go.kr/no010101/88411?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88411?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-18",
         "dept": "금융위원회(산업금융과)",
         "category": "보도자료"
@@ -195,7 +235,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250542",
         "title": "[금감원] 금감원, 2026년 하반기 은행권 내부통제 워크숍 개최",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250542&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250542&menuNo=200218&pageIndex=3",
         "date": "2026-12-17",
         "dept": "금융감독원(은행검사1국/은행검사2국)",
         "category": "보도자료"
@@ -203,7 +243,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250539",
         "title": "[금감원] 26.10월말 국내은행의 원화대출 연체율 현황(잠정)",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250539&menuNo=200218&pageIndex=2",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250539&menuNo=200218&pageIndex=3",
         "date": "2026-12-17",
         "dept": "금융감독원(은행리스크감독국)",
         "category": "보도자료"
@@ -219,7 +259,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88409",
         "title": "주주권익 제고를 위한 기업공시 개선방안 등  2026년 하반기 적극행정 우수공무원 시상",
-        "url": "https://www.fsc.go.kr/no010101/88409?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88409?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-17",
         "dept": "금융위원회(규제개혁법무담당관실)",
         "category": "보도자료"
@@ -363,7 +403,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250506",
         "title": "[금감원] 보험사기 「특별 신고 포상 기간」 운영 성과 및 향후 계획",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250506&menuNo=200218&pageIndex=4",
         "date": "2026-12-15",
         "dept": "금융감독원(보험사기대응단)",
         "category": "보도자료"
@@ -371,7 +411,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250505",
         "title": "[금감원] 이용자 눈높이에 맞게 확 바뀐 통합연금포털을 통해 내 연금을 CARE하세요",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250505&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250505&menuNo=200218&pageIndex=4",
         "date": "2026-12-15",
         "dept": "금융감독원(연금감독실/정보화전략국)",
         "category": "보도자료"
@@ -395,7 +435,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88365",
         "title": "가상자산사업자 변경신고 심사결과  및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
-        "url": "https://www.fsc.go.kr/no010101/88365?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88365?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-14",
         "dept": "금융위원회(가상자산검사과)",
         "category": "보도자료"
@@ -427,7 +467,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250479",
         "title": "[금감원] 택배, 교통범칙금 사칭 스미싱 증가 소비자경보 발령",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250479&menuNo=200218&pageIndex=5",
         "date": "2026-12-13",
         "dept": "금융감독원(여신금융감독국)",
         "category": "보도자료"
@@ -443,7 +483,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88352",
         "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
-        "url": "https://www.fsc.go.kr/no010101/88352?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88352?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-11",
         "dept": "금융위원회(혁신기획재정담당관실)",
         "category": "보도자료"
@@ -467,7 +507,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250464",
         "title": "[금감원] 금융감독원, 금융권 합동 사랑의 온기나눔 활동 실시",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250464&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250464&menuNo=200218&pageIndex=5",
         "date": "2026-12-11",
         "dept": "금융감독원(기획조정국)",
         "category": "보도자료"
@@ -595,7 +635,7 @@ window.regulatoryData = [
     {
         "id": "no030101_88330",
         "title": "금융시장동향(26.12.08)",
-        "url": "https://www.fsc.go.kr/no030101/88330?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88330?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-09",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1339,7 +1379,7 @@ window.regulatoryData = [
     {
         "id": "no030101_88227",
         "title": "금융시장동향(26.11.24)",
-        "url": "https://www.fsc.go.kr/no030101/88227?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88227?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-25",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -8869,60 +8909,5 @@ window.regulatoryData = [
         "law_name": "보험업법",
         "prom_no": "08902",
         "enf_date": "2008-06-15"
-    },
-    {
-        "id": "law_전자금융거래법_08863_2008-02-29",
-        "title": "[전자금융거래법] (공포 제08863호 | 시행일 2008-02-29)",
-        "url": "https://www.law.go.kr/법령/%EC%A0%84%EC%9E%90%EA%B8%88%EC%9C%B5%EA%B1%B0%EB%9E%98%EB%B2%95",
-        "date": "2008-02-29",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "전자금융거래법",
-        "prom_no": "08863",
-        "enf_date": "2008-02-29"
-    },
-    {
-        "id": "law_보험업법_08863_2008-02-29",
-        "title": "[보험업법] (공포 제08863호 | 시행일 2008-02-29)",
-        "url": "https://www.law.go.kr/법령/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95",
-        "date": "2008-02-29",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "보험업법",
-        "prom_no": "08863",
-        "enf_date": "2008-02-29"
-    },
-    {
-        "id": "law_보험업법_08852_2008-02-29",
-        "title": "[보험업법] (공포 제08852호 | 시행일 2008-02-29)",
-        "url": "https://www.law.go.kr/법령/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95",
-        "date": "2008-02-29",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "보험업법",
-        "prom_no": "08852",
-        "enf_date": "2008-02-29"
-    },
-    {
-        "id": "law_여신전문금융업법_08863_2008-02-29",
-        "title": "[여신전문금융업법] (공포 제08863호 | 시행일 2008-02-29)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2008-02-29",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "08863",
-        "enf_date": "2008-02-29"
-    },
-    {
-        "id": "law_여신전문금융업법_08852_2008-02-29",
-        "title": "[여신전문금융업법] (공포 제08852호 | 시행일 2008-02-29)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2008-02-29",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "08852",
-        "enf_date": "2008-02-29"
     }
 ];
