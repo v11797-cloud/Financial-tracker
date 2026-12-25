@@ -1,11 +1,43 @@
-window.lastUpdated = "2026-12-24 12:04 KST";
+window.lastUpdated = "2026-12-25 11:57 KST";
 window.regulatoryData = [
     {
         "id": "no010101_88461",
-        "title": "제4회 ‘금융위人상’, 혁신적인 성과에 파격포상. 금일 등록된 게시글",
+        "title": "제4회 ‘금융위人상’, 혁신적인 성과에 파격포상",
         "url": "https://www.fsc.go.kr/no010101/88461?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-24",
         "dept": "금융위원회(혁신기획재정담당관)",
+        "category": "보도자료"
+    },
+    {
+        "id": "no030101_88468",
+        "title": "금융시장동향(26.12.24)",
+        "url": "https://www.fsc.go.kr/no030101/88468?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-24",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "no030101_88464",
+        "title": "금융시장동향(26.12.23)",
+        "url": "https://www.fsc.go.kr/no030101/88464?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-24",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "no010101_88466",
+        "title": "금융위원회 인사보도(금정국장)",
+        "url": "https://www.fsc.go.kr/no010101/88466?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-24",
+        "dept": "금융위원회(행정인사과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "no010101_88463",
+        "title": "새도약기금 대부업권 참여를 확대하여 지원의 사각지대를 해소하겠습니다. -3개 대형 매입채권추심업체, 1조원 규모 채권 매각의사 표명",
+        "url": "https://www.fsc.go.kr/no010101/88463?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-24",
+        "dept": "금융위원회(서민금융과)",
         "category": "보도자료"
     },
     {
@@ -99,7 +131,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250612",
         "title": "[금감원] 금투산업 모험자본 공급 활성화를 위해 모험자본 의무규제를 합리적으로 개선합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250612&menuNo=200218&pageIndex=1",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250612&menuNo=200218&pageIndex=2",
         "date": "2026-12-22",
         "dept": "금융감독원(자본시장감독국)",
         "category": "보도자료"
@@ -163,7 +195,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88431",
         "title": "국민성장펀드가 K-바이오 산업의  글로벌 도약을 뒷받침하겠습니다. - 이억원 금융위원장, 대전 바이오산업 현장을 찾아 업계의견 청취",
-        "url": "https://www.fsc.go.kr/no010101/88431?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88431?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-21",
         "dept": "금융위원회(국민성장펀드추진단)",
         "category": "보도자료"
@@ -171,7 +203,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88429",
         "title": "이억원 금융위원장, 포용금융을 확산하는 ‘사람 살리는 금융’ 릴레이 캠페인 동참",
-        "url": "https://www.fsc.go.kr/no010101/88429?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88429?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-21",
         "dept": "금융위원회(서민금융과)",
         "category": "보도자료"
@@ -323,7 +355,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88375",
         "title": "제4차 「외환건전성협의회 겸  MSCI 선진국 지수 편입추진 TF」 개최",
-        "url": "https://www.fsc.go.kr/no010101/88375?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88375?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-16",
         "dept": "금융위원회(자본시장과,금융시장분석과,기획행정실)",
         "category": "보도자료"
@@ -331,7 +363,7 @@ window.regulatoryData = [
     {
         "id": "no010101_88371",
         "title": "상호저축은행법 시행령·감독규정 개정안 입법·규정변경예고 실시(‘26.12.16.~‘27.1.25.)",
-        "url": "https://www.fsc.go.kr/no010101/88371?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88371?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-16",
         "dept": "금융위원회(중소금융과)",
         "category": "보도자료"
@@ -379,7 +411,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250521",
         "title": "[금감원] 2026년 정기 신용위험평가 결과 및 향후 계획",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250521&menuNo=200218&pageIndex=3",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250521&menuNo=200218&pageIndex=4",
         "date": "2026-12-16",
         "dept": "금융감독원(신용감독국)",
         "category": "보도자료"
@@ -483,7 +515,7 @@ window.regulatoryData = [
     {
         "id": "fss_press_250493",
         "title": "[금감원] 보험 상품설명서, 중요한 정보부터 알기 쉽게 안내합니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218&pageIndex=4",
+        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250493&menuNo=200218&pageIndex=5",
         "date": "2026-12-14",
         "dept": "금융감독원(보험감독국)",
         "category": "보도자료"
@@ -539,7 +571,7 @@ window.regulatoryData = [
     {
         "id": "no030101_88349",
         "title": "금융시장동향(26.12.10)",
-        "url": "https://www.fsc.go.kr/no030101/88349?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88349?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -547,7 +579,7 @@ window.regulatoryData = [
     {
         "id": "no030101_88335",
         "title": "금융시장동향(26.12.09)",
-        "url": "https://www.fsc.go.kr/no030101/88335?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88335?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-10",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1251,7 +1283,7 @@ window.regulatoryData = [
     {
         "id": "no030101_88231",
         "title": "금융시장동향(26.11.25)",
-        "url": "https://www.fsc.go.kr/no030101/88231?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88231?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-26",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1307,7 +1339,7 @@ window.regulatoryData = [
     {
         "id": "no030101_88246",
         "title": "금융시장동향(26.11.26)",
-        "url": "https://www.fsc.go.kr/no030101/88246?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88246?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-26",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -8856,49 +8888,5 @@ window.regulatoryData = [
         "law_name": "전자금융거래법",
         "prom_no": "10303",
         "enf_date": "2010-11-18"
-    },
-    {
-        "id": "law_보험업법_10303_2010-11-18",
-        "title": "[보험업법] (공포 제10303호 | 시행일 2010-11-18)",
-        "url": "https://www.law.go.kr/법령/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95",
-        "date": "2010-05-17",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "보험업법",
-        "prom_no": "10303",
-        "enf_date": "2010-11-18"
-    },
-    {
-        "id": "law_여신전문금융업법_10062_2010-06-13",
-        "title": "[여신전문금융업법] (공포 제10062호 | 시행일 2010-06-13)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2010-03-12",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "10062",
-        "enf_date": "2010-06-13"
-    },
-    {
-        "id": "law_여신전문금융업법_09932_2010-03-19",
-        "title": "[여신전문금융업법] (공포 제09932호 | 시행일 2010-03-19)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2010-01-18",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "09932",
-        "enf_date": "2010-03-19"
-    },
-    {
-        "id": "law_보험업법_09617_2009-10-02",
-        "title": "[보험업법] (공포 제09617호 | 시행일 2009-10-02)",
-        "url": "https://www.law.go.kr/법령/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95",
-        "date": "2009-04-01",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "보험업법",
-        "prom_no": "09617",
-        "enf_date": "2009-10-02"
     }
 ];
