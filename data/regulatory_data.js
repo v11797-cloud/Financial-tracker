@@ -1,4 +1,4 @@
-window.lastUpdated = "2026-12-30 12:21 KST";
+window.lastUpdated = "2026-12-31 12:34 KST";
 window.regulatoryData = [
     {
         "id": "no010101_88495",
