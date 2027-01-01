@@ -1,7 +1,15 @@
 [
     {
+        "id": "no030101_88502",
+        "title": "금융시장동향(26.12.31)",
+        "url": "https://www.fsc.go.kr/no030101/88502?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-31",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
         "id": "no010101_88495",
-        "title": "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다. - 「민관합동 금융권 AX 추진단」 제1차 회의 개최. 금일 등록된 게시글",
+        "title": "금융 분야 AI 에이전트의 안전한 도입을 위해 단계적으로 실증하겠습니다. - 「민관합동 금융권 AX 추진단」 제1차 회의 개최",
         "url": "https://www.fsc.go.kr/no010101/88495?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-30",
         "dept": "금융위원회(디지털금융총괄과)",
@@ -9,18 +17,10 @@
     },
     {
         "id": "no010101_88494",
-        "title": "장병내일준비적금, 목돈 마련을 넘어  신용을 쌓는 자산으로 활용됩니다. - 성실납입정보를 활용한 신용가점 부여 추진. 금일 등록된 게시글",
+        "title": "장병내일준비적금, 목돈 마련을 넘어  신용을 쌓는 자산으로 활용됩니다. - 성실납입정보를 활용한 신용가점 부여 추진",
         "url": "https://www.fsc.go.kr/no010101/88494?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-30",
         "dept": "금융위원회(금융소비자정책과)",
-        "category": "보도자료"
-    },
-    {
-        "id": "fss_press_250723",
-        "title": "[금감원] 보험계약을 장기간 유지할 유인이 강화되도록 ’27.1.1일부터 판매수수료 분급제가 시행됩니다",
-        "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250723&menuNo=200218&pageIndex=1",
-        "date": "2026-12-30",
-        "dept": "금융감독원(보험감독국)",
         "category": "보도자료"
     },
     {
@@ -30,6 +30,30 @@
         "date": "2026-12-30",
         "dept": "금융감독원(기획조정국)",
         "category": "보도자료"
+    },
+    {
+        "id": "no030101_88500",
+        "title": "금융시장동향(26.12.30)",
+        "url": "https://www.fsc.go.kr/no030101/88500?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-30",
+        "dept": "금융위원회",
+        "category": "금융시장동향"
+    },
+    {
+        "id": "no010101_88497",
+        "title": "보험계약을 장기간 유지할 유인이 강화되도록 ’27.1.1일부터 판매수수료 분급제가 시행됩니다.",
+        "url": "https://www.fsc.go.kr/no010101/88497?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-30",
+        "dept": "금융위원회(보험과)",
+        "category": "보도자료"
+    },
+    {
+        "id": "notice_4203",
+        "title": "｢보험업감독규정｣ 일부개정고시안 규정변경예고",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4203&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "date": "2026-12-30",
+        "dept": "금융위원회",
+        "category": "입법예고"
     },
     {
         "id": "no010101_88482",
@@ -162,7 +186,7 @@
     {
         "id": "no010101_88475",
         "title": "불법 가상자산 취급업자(특금법상 미신고 가상자산사업자)에 대한 수사의뢰(DAXA, 9건) 및 접속차단(9건) 요청",
-        "url": "https://www.fsc.go.kr/no010101/88475?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88475?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-28",
         "dept": "금융위원회(금융정보분석원)",
         "category": "보도자료"
@@ -346,7 +370,7 @@
     {
         "id": "no010101_88451",
         "title": "2026년 D-테스트베드  시상식 및 현장 간담회 개최",
-        "url": "https://www.fsc.go.kr/no010101/88451?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no010101/88451?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-22",
         "dept": "금융위원회(디지털금융총괄과)",
         "category": "보도자료"
@@ -506,7 +530,7 @@
     {
         "id": "no030101_88403",
         "title": "금융시장동향(26.12.16)",
-        "url": "https://www.fsc.go.kr/no030101/88403?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88403?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-17",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -522,7 +546,7 @@
     {
         "id": "no030101_88373",
         "title": "금융시장동향(26.12.15)",
-        "url": "https://www.fsc.go.kr/no030101/88373?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88373?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-16",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1074,7 +1098,7 @@
     {
         "id": "no030101_88305",
         "title": "금융시장동향(26.12.02)",
-        "url": "https://www.fsc.go.kr/no030101/88305?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88305?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-03",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1178,7 +1202,7 @@
     {
         "id": "no030101_88288",
         "title": "금융시장동향(26.12.01)",
-        "url": "https://www.fsc.go.kr/no030101/88288?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/no030101/88288?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-12-02",
         "dept": "금융위원회",
         "category": "금융시장동향"
@@ -1402,7 +1426,7 @@
     {
         "id": "notice_4193",
         "title": "「서민의 금융생활 지원에 관한 규정」 일부개정고시안 재규정변경예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4193&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4193&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-11-30",
         "dept": "금융위원회",
         "category": "입법예고"
@@ -3640,7 +3664,7 @@
     {
         "id": "notice_4183",
         "title": "｢전자등록업규정｣ 일부개정고시안 규정변경예고",
-        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4183&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+        "url": "https://www.fsc.go.kr/po040301/view?noticeId=4183&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
         "date": "2026-10-02",
         "dept": "금융위원회",
         "category": "입법예고"
@@ -8779,38 +8803,5 @@
         "law_name": "보험업법",
         "prom_no": "13613",
         "enf_date": "2015-12-22"
-    },
-    {
-        "id": "law_보험업법_13612_2015-12-22",
-        "title": "[보험업법] (공포 제13612호 | 시행일 2015-12-22)",
-        "url": "https://www.law.go.kr/법령/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95",
-        "date": "2015-12-22",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "보험업법",
-        "prom_no": "13612",
-        "enf_date": "2015-12-22"
-    },
-    {
-        "id": "law_금융회사의 지배구조에 관한 법률_13453_2016-08-01",
-        "title": "[금융회사의 지배구조에 관한 법률] (공포 제13453호 | 시행일 2016-08-01)",
-        "url": "https://www.law.go.kr/법령/%EA%B8%88%EC%9C%B5%ED%9A%8C%EC%82%AC%EC%9D%98%20%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
-        "date": "2015-07-31",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "금융회사의 지배구조에 관한 법률",
-        "prom_no": "13453",
-        "enf_date": "2016-08-01"
-    },
-    {
-        "id": "law_여신전문금융업법_13453_2016-08-01",
-        "title": "[여신전문금융업법] (공포 제13453호 | 시행일 2016-08-01)",
-        "url": "https://www.law.go.kr/법령/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95",
-        "date": "2015-07-31",
-        "dept": "법제처/관보",
-        "category": "공포법령",
-        "law_name": "여신전문금융업법",
-        "prom_no": "13453",
-        "enf_date": "2016-08-01"
     }
 ]
